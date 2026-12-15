@@ -1,22 +1,24 @@
 # Hi, I'm Anand Chavan 👋
 
-<img align="right" alt="Coding Animation" width="300" src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" />
+<img align="right" alt="Coding Animation" width="300" src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif" />
 
 ### 💻 Full Stack Developer | Pune, Maharashtra, India
 
 - 🌱 I'm currently learning **React**
 - 💬 Ask me about **HTML, CSS, Bootstrap, SQL, Java, JavaScript**
 - 🚀 I enjoy building **real-world projects** and learning new technologies
-- 📫 Reach me at **chavanan522@gmail.com**
+- 📫 Reach me via the Gmail badge below
 
 <br clear="right"/>
 
 ---
 
 <div align="center">
-
-![snake gif](https://github.com/chavananand522/chavananand522/blob/output/github-snake-dark.svg)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chavananand522/chavananand522/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chavananand522/chavananand522/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/chavananand522/chavananand522/output/github-snake-dark.svg" />
+  </picture>
 </div>
 
 ### 🌐 Connect With Me
@@ -48,35 +50,24 @@
 
 ### 🚀 My Projects
 
-<p align="center">
-  <a href="https://github.com/chavananand522/PIZZA-CASE-STUDY"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=PIZZA-CASE-STUDY&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Pizza Case Study" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/chavananand522/Arithmetic-Menu-Driven-Application"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Arithmetic-Menu-Driven-Application&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Arithmetic Menu Driven Application" /></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/chavananand522/Currency-Converter"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Currency-Converter&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Currency Converter" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/chavananand522/GitHub-Profile-Card"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=GitHub-Profile-Card&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="GitHub Profile Card" /></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/chavananand522/Edusity--Education-Website"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Edusity--Education-Website&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Edusity Education Website" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/chavananand522/Student-Management-System"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Student-Management-System&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Student Management System" /></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/chavananand522/Student-Grade-Calculator"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Student-Grade-Calculator&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Student Grade Calculator" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/chavananand522/ATM-Simulation-System"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=ATM-Simulation-System&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="ATM Simulation System" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/chavananand522/PIZZA-CASE-STUDY"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=PIZZA-CASE-STUDY&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Pizza Case Study" /></a></td>
+    <td><a href="https://github.com/chavananand522/Arithmetic-Menu-Driven-Application"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Arithmetic-Menu-Driven-Application&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Arithmetic Menu Driven Application" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/chavananand522/Currency-Converter"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Currency-Converter&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Currency Converter" /></a></td>
+    <td><a href="https://github.com/chavananand522/GitHub-Profile-Card"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=GitHub-Profile-Card&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="GitHub Profile Card" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/chavananand522/Edusity--Education-Website"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Edusity--Education-Website&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Edusity Education Website" /></a></td>
+    <td><a href="https://github.com/chavananand522/Student-Management-System"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Student-Management-System&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Student Management System" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/chavananand522/Student-Grade-Calculator"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=Student-Grade-Calculator&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="Student Grade Calculator" /></a></td>
+    <td><a href="https://github.com/chavananand522/ATM-Simulation-System"><img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=chavananand522&repo=ATM-Simulation-System&theme=tokyonight&border_radius=12&show_owner=false&description_lines_count=1" alt="ATM Simulation System" /></a></td>
+  </tr>
+</table>
 
 ---
 
@@ -87,11 +78,8 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/chavananand522">
-    <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=chavananand522&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  </a><a href="https://github.com/chavananand522">
-    <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chavananand522&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-  </a>
+  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api?username=chavananand522&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=14400" alt="GitHub Statistics" />
+  <img width="49%" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chavananand522&layout=compact&langs_count=8&theme=github_dark&hide_border=true&cache_seconds=14400" alt="Most Used Languages" />
 </div>
 
 <p align="center">
